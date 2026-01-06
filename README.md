@@ -1,2 +1,1 @@
-# Jackpapua-
-https//: prediksi Jack.com
+prediksi-jackpapua
